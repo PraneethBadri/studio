@@ -1,10 +1,10 @@
 import type { PersonalInfo, Education, Experience, Achievement, Certification } from '@/lib/types';
 
 export const personalInfo: PersonalInfo = {
-  name: "Alex Doe",
+  name: "B.Praneeth",
   title: "Computer Science Engineering Fresher",
   contact: {
-    email: "alex.doe@email.com",
+    email: "b.praneeth@email.com",
     phone: "+1 234 567 890",
     address: "Mountain View, California"
   },
